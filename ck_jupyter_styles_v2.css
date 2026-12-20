@@ -78,12 +78,22 @@
     background-color: #dceeed !important;
 }
 
-/* Match alternating table rows to the surrounding callout. */
+/* Match alternating table rows to the surrounding callout.
+   Odd rows use a 50% blend of the callout background with white. */
+.teacher-note table tbody > tr:nth-child(odd) {
+    background-color: #fff4f6 !important;
+}
 .teacher-note table tbody > tr:nth-child(even) {
     background-color: #ffe8ec !important;
 }
+.discussion-question table tbody > tr:nth-child(odd) {
+    background-color: #f7f4fb !important;
+}
 .discussion-question table tbody > tr:nth-child(even) {
     background-color: #eee8f6 !important;
+}
+.guided-notes table tbody > tr:nth-child(odd) {
+    background-color: #f8fcfc !important;
 }
 .guided-notes table tbody > tr:nth-child(even) {
     background-color: #f1f8f8 !important;
