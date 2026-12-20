@@ -78,6 +78,17 @@
     background-color: #dceeed !important;
 }
 
+/* Match alternating table rows to the surrounding callout. */
+.teacher-note table tbody > tr:nth-child(even) {
+    background-color: #ffe8ec !important;
+}
+.discussion-question table tbody > tr:nth-child(even) {
+    background-color: #eee8f6 !important;
+}
+.guided-notes table tbody > tr:nth-child(even) {
+    background-color: #f1f8f8 !important;
+}
+
 /* Adjust line spacing for Level 3 headings */
 .rendered_html h3 {
     font-size: 128.6%;
