@@ -20,9 +20,10 @@
     padding-left: 20px;
     color: #000000;
 }
-.teacher-note code {
+.teacher-note > code,
+.teacher-note :not(pre) > code {
     color: #000000;
-    background-color: #ffd3da;
+    background-color: #ffd3da !important;
 }
 
 /* Discussion Question */
@@ -42,9 +43,10 @@
 .discussion-question h3:first-child {
     margin-top: 0 !important;
 }
-.discussion-question code {
+.discussion-question > code,
+.discussion-question :not(pre) > code {
     color: #000000;
-    background-color: #e0d5ef;
+    background-color: #e0d5ef !important;
 }
 
 /* Guided Notes */
@@ -70,9 +72,10 @@
     padding-left: 20px;
     color: #000000;
 }
-.guided-notes code {
+.guided-notes > code,
+.guided-notes :not(pre) > code {
     color: #000000;
-    background-color: #dceeed;
+    background-color: #dceeed !important;
 }
 
 /* Adjust line spacing for Level 3 headings */
